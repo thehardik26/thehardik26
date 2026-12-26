@@ -18,17 +18,15 @@
   <a href="https://pinterest.com/hardikpamale4"><img src="https://img.shields.io/badge/Pinterest-1a1b27?style=for-the-badge&logo=pinterest&logoColor=A970FF&labelColor=1a1b27" alt="Pinterest"/></a>
 </p>
 
-<!-- ============ PROFILE VIEWS ============ -->
+<!-- ============ PROFILE VIEWS & FOLLOWERS ============ -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thehardik26&color=A970FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/thehardik26?label=Followers&style=for-the-badge&color=61DAFB&labelColor=1a1b27&logo=github" alt="GitHub followers"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:61DAFB,100:A970FF&height=3" width="100%" alt=""/>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Waving hand"/> About Me
-
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="330" alt="Animated coding illustration"/>
+## 👨‍💻 About Me
 
 - 🔭 **Currently Building:** Full-stack web apps with **React**, **Tailwind CSS**, **DRF / FastAPI**, and **MySQL**
 - 🌱 **Currently Learning:** **FastAPI** microservice orchestration, **Redis** caching strategies, and **Docker** workflows
@@ -37,9 +35,7 @@
 - 💬 **Ask Me About:** React, Tailwind CSS, Django, FastAPI, and database architecture
 - ⚡ **Fun Fact:** *Django brings the batteries, FastAPI brings the speed!*
 
-<br clear="right"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:61DAFB,100:A970FF&height=3" width="100%" alt=""/>
 
 ## 💻 Tech Stack & Arsenal
 
@@ -66,7 +62,7 @@
   </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:61DAFB,100:A970FF&height=3" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -74,65 +70,75 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=61DAFB&center=true&vCenter=true&width=520&lines=Building+Full-Stack+Web+%26+AI+Applications;Click+any+card+below+to+explore+the+code!" alt="Projects Typing SVG"/>
 </p>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
+      <h3><a href="https://github.com/thehardik26/RegulaMind-AI">🤖 RegulaMind AI</a></h3>
+      <p>Full-stack AI web application built with React and Django.</p>
+      <img src="https://img.shields.io/badge/React-1a1b27?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=flat-square&logo=tailwind-css&logoColor=61DAFB" alt="Tailwind CSS"/>
+      <img src="https://img.shields.io/badge/Django-1a1b27?style=flat-square&logo=django&logoColor=A970FF" alt="Django"/>
+      <br/><br/>
       <a href="https://github.com/thehardik26/RegulaMind-AI">
-        <img src="https://github-readme-stats.shion.dev/api/pin/?username=thehardik26&repo=RegulaMind-AI&theme=tokyonight&bg_color=1a1b27&title_color=61DAFB&icon_color=A970FF&border_color=61DAFB&show_owner=false" width="100%" alt="RegulaMind AI"/>
+        <img src="https://img.shields.io/badge/View_Repository-61DAFB?style=for-the-badge&logo=github&logoColor=1a1b27" alt="View RegulaMind AI"/>
       </a>
-      <br/>
-      <sub><b>Stack:</b> React • Tailwind CSS • React Bootstrap • Django</sub>
     </td>
     <td width="50%" align="center">
+      <h3><a href="https://github.com/thehardik26/ChessHub">♟️ ChessHub</a></h3>
+      <p>Chess game and tournament management web platform.</p>
+      <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=flat-square&logo=postgresql&logoColor=61DAFB" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/Render-1a1b27?style=flat-square&logo=render&logoColor=A970FF" alt="Render"/>
+      <br/><br/>
       <a href="https://github.com/thehardik26/ChessHub">
-        <img src="https://github-readme-stats.shion.dev/api/pin/?username=thehardik26&repo=ChessHub&theme=tokyonight&bg_color=1a1b27&title_color=61DAFB&icon_color=A970FF&border_color=A970FF&show_owner=false" width="100%" alt="ChessHub"/>
+        <img src="https://img.shields.io/badge/View_Repository-A970FF?style=for-the-badge&logo=github&logoColor=1a1b27" alt="View ChessHub"/>
       </a>
-      <br/>
-      <sub><b>Stack:</b> Web App • PostgreSQL • Render</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
+      <h3><a href="https://github.com/thehardik26/TryCatchTravelProject">✈️ TryCatchTravelProject</a></h3>
+      <p>Multi-agent AI travel planner with structured schemas and budget optimization.</p>
+      <img src="https://img.shields.io/badge/Python-1a1b27?style=flat-square&logo=python&logoColor=61DAFB" alt="Python"/>
+      <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat-square&logo=fastapi&logoColor=61DAFB" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/LangGraph-1a1b27?style=flat-square&logoColor=A970FF" alt="LangGraph"/>
+      <br/><br/>
       <a href="https://github.com/thehardik26/TryCatchTravelProject">
-        <img src="https://github-readme-stats.shion.dev/api/pin/?username=thehardik26&repo=TryCatchTravelProject&theme=tokyonight&bg_color=1a1b27&title_color=61DAFB&icon_color=A970FF&border_color=A970FF&show_owner=false" width="100%" alt="TryCatchTravelProject"/>
+        <img src="https://img.shields.io/badge/View_Repository-A970FF?style=for-the-badge&logo=github&logoColor=1a1b27" alt="View TryCatchTravelProject"/>
       </a>
-      <br/>
-      <sub><b>Stack:</b> Python • FastAPI • LangGraph • Pydantic</sub>
     </td>
     <td width="50%" align="center">
+      <h3><a href="https://github.com/thehardik26/React-Resume-Builder">📄 React Resume Builder</a></h3>
+      <p>Dynamic resume builder with selectable templates and live A4 previews.</p>
+      <img src="https://img.shields.io/badge/React-1a1b27?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Live_A4_Preview-1a1b27?style=flat-square&logoColor=A970FF" alt="Live A4 Preview"/>
+      <br/><br/>
       <a href="https://github.com/thehardik26/React-Resume-Builder">
-        <img src="https://github-readme-stats.shion.dev/api/pin/?username=thehardik26&repo=React-Resume-Builder&theme=tokyonight&bg_color=1a1b27&title_color=61DAFB&icon_color=A970FF&border_color=61DAFB&show_owner=false" width="100%" alt="React Resume Builder"/>
+        <img src="https://img.shields.io/badge/View_Repository-61DAFB?style=for-the-badge&logo=github&logoColor=1a1b27" alt="View React Resume Builder"/>
       </a>
-      <br/>
-      <sub><b>Stack:</b> React • Dynamic Forms • Live A4 Preview</sub>
     </td>
   </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:61DAFB,100:A970FF&height=3" width="100%" alt=""/>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thehardik26&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" alt="GitHub Trophies"/>
-</p>
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=thehardik26&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&bg_color=1a1b27&title_color=61DAFB&icon_color=A970FF" height="175" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=thehardik26&theme=tokyonight&hide_border=true&layout=compact&bg_color=1a1b27&title_color=61DAFB" height="175" alt="Top languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thehardik26&theme=tokyonight" width="100%" alt="GitHub profile details"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thehardik26&theme=tokyonight" height="175" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thehardik26&theme=tokyonight" height="175" alt="Top languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=thehardik26&theme=tokyonight&hide_border=true&background=1a1b27&ring=61DAFB&fire=A970FF&currStreakLabel=61DAFB" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thehardik26&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=61DAFB&line=A970FF&point=ffffff" width="100%" alt="Contribution activity graph"/>
-</p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon divider"/>
+
 
 ## 🐍 Contribution Snake
 
